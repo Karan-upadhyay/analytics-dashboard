@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "FitTrack Pro",
+    "category": "Health",
+    "downloads": "1.2M",
+    "rating": 4.8,
+    "revenue": "$120K"
+  },
+  {
+    "id": 2,
+    "name": "WealthBuilder",
+    "category": "Finance",
+    "downloads": "800K",
+    "rating": 4.6,
+    "revenue": "$250K"
+  },
+  {
+    "id": 3,
+    "name": "Battle Arena X",
+    "category": "Gaming",
+    "downloads": "5M",
+    "rating": 4.5,
+    "revenue": "$1.5M"
+  },
+  {
+    "id": 4,
+    "name": "LearnLingo",
+    "category": "Education",
+    "downloads": "2M",
+    "rating": 4.9,
+    "revenue": "$80K"
+  },
+  {
+    "id": 5,
+    "name": "TaskMaster",
+    "category": "Productivity",
+    "downloads": "1.5M",
+    "rating": 4.7,
+    "revenue": "$95K"
+  },
+  {
+    "id": 6,
+    "name": "MediCalm",
+    "category": "Health",
+    "downloads": "500K",
+    "rating": 4.4,
+    "revenue": "$40K"
+  },
+  {
+    "id": 7,
+    "name": "CryptoTracker",
+    "category": "Finance",
+    "downloads": "3M",
+    "rating": 4.2,
+    "revenue": "$400K"
+  },
+  {
+    "id": 8,
+    "name": "Puzzle Quest",
+    "category": "Gaming",
+    "downloads": "1M",
+    "rating": 4.6,
+    "revenue": "$150K"
+  },
+  {
+    "id": 9,
+    "name": "CodeAcademy Mobile",
+    "category": "Education",
+    "downloads": "900K",
+    "rating": 4.8,
+    "revenue": "$110K"
+  },
+  {
+    "id": 10,
+    "name": "FocusTimer",
+    "category": "Productivity",
+    "downloads": "600K",
+    "rating": 4.5,
+    "revenue": "$30K"
+  }
+]
